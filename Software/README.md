@@ -1,0 +1,4 @@
+- Use vscode with SDCC compiler installed on the host system
+- make all, compiles the project
+- make flash flashes the project to the target MCU (the MCU need to be in bootloader mode)
+- make clean, cleans the project
