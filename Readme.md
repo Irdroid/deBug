@@ -14,6 +14,7 @@ The physical debuging serial interface (CH551, CH552, CH554) is UART0. It is pre
 - To use the library in your Project you just need those four files. The library gives the user the ability to configure the required UART parameters to use the printf style debuging. 
 - Minimal printf implementation (in order save flash space) which is available in xprintf.c and xprintf.h. (with this the library flash size is about 1.4k)
 - The library also works with the standard printf (stdio.h), but this would require more flash space(about 3k)
+- VScode environment with SDCC compiler for CH55x MCUs
 
 
 To use the library you need to include the debug.h in your project and:
